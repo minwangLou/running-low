@@ -1,0 +1,5 @@
+# Git decide qué es texto; el texto se guarda con LF en el repo
+* text=auto
+
+# scripts que se ejecutarán en Linux (Docker, CI): LF también en tu disco
+*.sh text eol=lf
